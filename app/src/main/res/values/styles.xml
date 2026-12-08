@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<resources>
+    <style name="ASN.Text.Display" parent="">
+        <item name="android:textSize">@dimen/asn_text_display</item>
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textColor">@color/asn_text_primary</item>
+        <item name="android:letterSpacing">-0.014</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:fontFeatureSettings">"tnum"</item>
+    </style>
+    <style name="ASN.Text.Headline.L" parent="">
+        <item name="android:textSize">@dimen/asn_text_headline_l</item>
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textColor">@color/asn_text_primary</item>
+        <item name="android:letterSpacing">-0.009</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="ASN.Text.Headline.M" parent="">
+        <item name="android:textSize">@dimen/asn_text_headline_m</item>
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="android:textColor">@color/asn_text_primary</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="ASN.Text.Body.M" parent="">
+        <item name="android:textSize">@dimen/asn_text_body_m</item>
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textColor">@color/asn_text_secondary</item>
+        <item name="android:letterSpacing">0.014</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:lineSpacingExtra">1sp</item>
+    </style>
+    <style name="ASN.Text.Label.L" parent="">
+        <item name="android:textSize">@dimen/asn_text_label_l</item>
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="android:textColor">@color/asn_text_primary</item>
+        <item name="android:letterSpacing">0.007</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="ASN.Text.Label.M" parent="">
+        <item name="android:textSize">@dimen/asn_text_label_m</item>
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="android:textColor">@color/asn_text_secondary</item>
+        <item name="android:letterSpacing">0.033</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="ASN.Chip" parent="ASN.Text.Label.M">
+        <item name="android:minHeight">@dimen/asn_touch_min</item>
+        <item name="android:paddingLeft">@dimen/asn_space_m</item>
+        <item name="android:paddingRight">@dimen/asn_space_m</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/asn_chip_text</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:drawablePadding">@dimen/asn_space_xs</item>
+        <item name="android:background">@drawable/asn_chip</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:stateListAnimator">@animator/asn_press_scale</item>
+    </style>
+
+    <style name="Key" parent="ASN.Text.Headline.L">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">@dimen/asn_space_xs</item>
+        <item name="android:background">@drawable/asn_key_number</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:gravity">center</item>
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:fontFeatureSettings">"tnum"</item>
+        <item name="android:stateListAnimator">@animator/asn_press_scale</item>
+    </style>
+    <style name="Key.Clear">
+        <item name="android:background">@drawable/asn_key_operator</item>
+        <item name="android:textSize">@dimen/asn_text_title_l</item>
+    </style>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/ASN.Text.Label.L"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/asn_touch_min"
+    android:background="@drawable/asn_item"
+    android:drawablePadding="@dimen/asn_space_s"
+    android:ellipsize="end"
+    android:gravity="center_vertical"
+    android:maxLines="1"
+    android:paddingLeft="@dimen/asn_space_l"
+    android:paddingRight="@dimen/asn_space_l" />

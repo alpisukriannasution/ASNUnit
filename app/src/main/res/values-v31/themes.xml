@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<resources>
+    <style name="AppTheme" parent="Theme.ASN">
+        <item name="android:windowSplashScreenBackground">@color/asn_bg_base</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/asn_icon_background</item>
+    </style>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetTop="@dimen/asn_control_inset"
+    android:insetBottom="@dimen/asn_control_inset">
+    <selector
+        android:enterFadeDuration="@integer/asn_motion_press"
+        android:exitFadeDuration="@integer/asn_motion_release">
+        <item android:state_pressed="true">
+            <shape android:shape="rectangle">
+                <solid android:color="@color/asn_surface_overlay" />
+                <corners android:radius="@dimen/asn_radius_s" />
+            </shape>
+        </item>
+        <item>
+            <shape android:shape="rectangle">
+                <solid android:color="@color/asn_surface_3" />
+                <corners android:radius="@dimen/asn_radius_s" />
+            </shape>
+        </item>
+    </selector>
+</inset>

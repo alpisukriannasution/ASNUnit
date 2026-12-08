@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<resources>
+    <style name="Theme.ASN" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/asn_bg_base</item>
+        <item name="colorAccent">@color/asn_accent</item>
+        <item name="android:colorBackground">@color/asn_bg_base</item>
+        <item name="android:windowBackground">@color/asn_bg_base</item>
+        <item name="android:textColorPrimary">@color/asn_text_primary</item>
+        <item name="android:textColorSecondary">@color/asn_text_secondary</item>
+        <item name="android:statusBarColor">@color/asn_bg_base</item>
+        <item name="android:navigationBarColor">@color/asn_bg_base</item>
+        <item name="android:fontFamily">@font/manrope</item>
+    </style>
+
+    <style name="AppTheme" parent="Theme.ASN" />
+
+    <style name="ASN.PopupAnimation" parent="">
+        <item name="android:windowEnterAnimation">@anim/asn_popup_enter</item>
+        <item name="android:windowExitAnimation">@anim/asn_popup_exit</item>
+    </style>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:enterFadeDuration="@integer/asn_motion_press"
+    android:exitFadeDuration="@integer/asn_motion_release">
+    <item android:state_activated="true">
+        <color android:color="@color/asn_accent_container" />
+    </item>
+    <item android:state_pressed="true">
+        <color android:color="@color/asn_surface_pressed" />
+    </item>
+    <item>
+        <color android:color="@color/asn_transparent" />
+    </item>
+</selector>

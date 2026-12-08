@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/asn_field"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingLeft="@dimen/asn_card_padding"
+    android:paddingTop="@dimen/asn_space_l"
+    android:paddingRight="@dimen/asn_space_m"
+    android:paddingBottom="@dimen/asn_space_l">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/asn_space_m"
+        android:layout_weight="1"
+        android:orientation="vertical">
+        <com.asnproject.asnunit.ui.KeypadEditText
+            android:id="@+id/field_value"
+            style="@style/ASN.Text.Display"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/asn_field_height"
+            android:background="@color/asn_transparent"
+            android:gravity="center_vertical|start"
+            android:hint="@string/hint_zero"
+            android:maxLines="1"
+            android:padding="0dp"
+            android:scrollHorizontally="true"
+            android:textAlignment="viewStart"
+            android:textColorHint="@color/asn_text_disabled"
+            android:textCursorDrawable="@drawable/asn_cursor" />
+        <TextView
+            android:id="@+id/field_unit_name"
+            style="@style/ASN.Text.Body.M"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/asn_space_2xs"
+            android:ellipsize="end"
+            android:gravity="start"
+            android:maxLines="1"
+            android:textAlignment="viewStart" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/field_unit_button"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/asn_touch_min"
+        android:background="@drawable/asn_button_tonal"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:minWidth="@dimen/asn_button_min_width"
+        android:orientation="horizontal"
+        android:paddingLeft="@dimen/asn_space_m"
+        android:paddingRight="@dimen/asn_space_s"
+        android:stateListAnimator="@animator/asn_press_scale">
+        <TextView
+            android:id="@+id/field_unit_symbol"
+            style="@style/ASN.Text.Label.M"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:textColor="@color/asn_text_primary" />
+        <ImageView
+            android:layout_width="@dimen/asn_icon_xs"
+            android:layout_height="@dimen/asn_icon_xs"
+            android:layout_marginLeft="@dimen/asn_space_xs"
+            android:importantForAccessibility="no"
+            android:src="@drawable/asn_ic_expand_more" />
+    </LinearLayout>
+</LinearLayout>

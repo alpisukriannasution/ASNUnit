@@ -1,0 +1,26 @@
+ASN Unit
+Copyright 2026 Alpi Sukrian Nasution, ASN Project
+Bagian dari ASN Suite.
+
+Saya mengembangkan produk ini sebagai custom build (karya turunan) dari:
+
+  Unit Converter Ultimate
+  Copyright Phil Shadlyn (physphil) dan kontributor
+  https://github.com/physphil/unitconverterultimate
+  Apache License, Version 2.0
+
+Pemberitahuan hak cipta proyek asal dipertahankan pada bagian yang berasal
+darinya. Perubahan dan komponen baru saya buat sendiri (Alpi Sukrian
+Nasution, ASN Project); berkas yang dimodifikasi membawa pemberitahuan
+perubahan pada header-nya. Rincian ada di LICENSES.md.
+
+Komponen pihak ketiga yang ikut terdistribusi:
+
+  AndroidX, Kotlin Standard Library, JetBrains Annotations, Guava
+  ListenableFuture, Material Design Icons (Google LLC)
+    — Apache License 2.0
+  Manrope (variabel), Copyright 2019 The Manrope Project Authors
+  (https://github.com/googlefonts/manrope)
+    — SIL Open Font License 1.1
+
+Daftar lengkap ada di LICENSES.md.

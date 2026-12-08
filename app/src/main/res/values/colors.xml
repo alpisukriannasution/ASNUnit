@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<resources>
+    <color name="asn_bg_base">#121315</color>
+    <color name="asn_bg_secondary">#17181B</color>
+    <color name="asn_surface_2">#222328</color>
+    <color name="asn_surface_3">#2A2B31</color>
+    <color name="asn_surface_overlay">#303137</color>
+
+    <color name="asn_text_primary">#E8E9EC</color>
+    <color name="asn_text_secondary">#A6A8B0</color>
+    <color name="asn_text_disabled">#55575E</color>
+
+    <color name="asn_border">#2C2D33</color>
+    <color name="asn_focus_ring">#575B68</color>
+
+    <color name="asn_accent">#C9CCD6</color>
+    <color name="asn_accent_container">#2E3038</color>
+
+    <color name="asn_key_number_pressed">#2D2E34</color>
+    <color name="asn_key_operator_pressed">#35363D</color>
+
+    <color name="asn_icon_foreground">#F2F3F5</color>
+    <color name="asn_icon_background">#1C1D21</color>
+
+    <color name="asn_surface_pressed">#393A41</color>
+    <color name="asn_transparent">#00000000</color>
+</resources>

@@ -1,0 +1,37 @@
+// ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.asnproject.asnunit'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.asnproject.asnunit"
+        minSdk 26
+        targetSdk 34
+        versionCode 3
+        versionName "1.2"
+        resConfigs 'id', 'en'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+
+    testImplementation 'junit:junit:4.13.2'
+}

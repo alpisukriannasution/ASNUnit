@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<resources>
+    <dimen name="asn_space_2xs">2dp</dimen>
+    <dimen name="asn_space_xs">4dp</dimen>
+    <dimen name="asn_space_s">8dp</dimen>
+    <dimen name="asn_space_m">12dp</dimen>
+    <dimen name="asn_space_l">16dp</dimen>
+    <dimen name="asn_space_xl">24dp</dimen>
+
+    <dimen name="asn_margin_screen">16dp</dimen>
+    <dimen name="asn_card_padding">16dp</dimen>
+    <dimen name="asn_card_gap">12dp</dimen>
+
+    <dimen name="asn_touch_min">48dp</dimen>
+    <dimen name="asn_button_min_width">64dp</dimen>
+    <dimen name="asn_control_inset">6dp</dimen>
+    <dimen name="asn_menu_width">240dp</dimen>
+    <dimen name="asn_field_height">56dp</dimen>
+    <dimen name="asn_keypad_height">288dp</dimen>
+    <dimen name="asn_chip_fade">24dp</dimen>
+    <dimen name="asn_stroke">1dp</dimen>
+    <dimen name="asn_stroke_focus">2dp</dimen>
+
+    <dimen name="asn_radius_s">12dp</dimen>
+    <dimen name="asn_radius_m">16dp</dimen>
+    <dimen name="asn_radius_xl">28dp</dimen>
+    <dimen name="asn_radius_key">24dp</dimen>
+
+    <dimen name="asn_icon_xs">16dp</dimen>
+    <dimen name="asn_icon_s">20dp</dimen>
+
+    <dimen name="asn_text_display">36sp</dimen>
+    <dimen name="asn_text_headline_l">28sp</dimen>
+    <dimen name="asn_text_headline_m">24sp</dimen>
+    <dimen name="asn_text_title_l">20sp</dimen>
+    <dimen name="asn_text_body_m">14sp</dimen>
+    <dimen name="asn_text_label_l">14sp</dimen>
+    <dimen name="asn_text_label_m">12sp</dimen>
+</resources>

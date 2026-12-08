@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:overScrollMode="ifContentScrolls"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            style="@style/ASN.Text.Headline.M"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingLeft="@dimen/asn_margin_screen"
+            android:paddingTop="@dimen/asn_space_xl"
+            android:paddingRight="@dimen/asn_margin_screen"
+            android:paddingBottom="@dimen/asn_space_m"
+            android:text="@string/title" />
+
+        <com.asnproject.asnunit.ui.FadingHorizontalScrollView
+            android:id="@+id/chip_scroll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipToPadding="false"
+            android:fadingEdge="none"
+            android:overScrollMode="never"
+            android:paddingLeft="@dimen/asn_margin_screen"
+            android:paddingRight="@dimen/asn_margin_screen"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/chip_row"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </com.asnproject.asnunit.ui.FadingHorizontalScrollView>
+
+        <include
+            android:id="@+id/field_input"
+            layout="@layout/partial_field"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/asn_margin_screen"
+            android:layout_marginTop="@dimen/asn_card_gap"
+            android:layout_marginRight="@dimen/asn_margin_screen" />
+
+        <include
+            android:id="@+id/field_output"
+            layout="@layout/partial_field"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/asn_margin_screen"
+            android:layout_marginTop="@dimen/asn_card_gap"
+            android:layout_marginRight="@dimen/asn_margin_screen"
+            android:layout_marginBottom="@dimen/asn_space_l" />
+    </LinearLayout>
+</ScrollView>

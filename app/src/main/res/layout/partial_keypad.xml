@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/asn_keypad_bg"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingLeft="@dimen/asn_space_m"
+    android:paddingTop="@dimen/asn_space_l"
+    android:paddingRight="@dimen/asn_space_m"
+    android:paddingBottom="@dimen/asn_space_l"
+    tools:ignore="HardcodedText">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="@dimen/asn_keypad_height"
+        android:layout_weight="3"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+            <TextView
+                style="@style/Key"
+                android:tag="7"
+                android:text="7" />
+            <TextView
+                style="@style/Key"
+                android:tag="8"
+                android:text="8" />
+            <TextView
+                style="@style/Key"
+                android:tag="9"
+                android:text="9" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+            <TextView
+                style="@style/Key"
+                android:tag="4"
+                android:text="4" />
+            <TextView
+                style="@style/Key"
+                android:tag="5"
+                android:text="5" />
+            <TextView
+                style="@style/Key"
+                android:tag="6"
+                android:text="6" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+            <TextView
+                style="@style/Key"
+                android:tag="1"
+                android:text="1" />
+            <TextView
+                style="@style/Key"
+                android:tag="2"
+                android:text="2" />
+            <TextView
+                style="@style/Key"
+                android:tag="3"
+                android:text="3" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+            <TextView
+                style="@style/Key"
+                android:tag="neg"
+                android:text="±"
+                android:contentDescription="@string/key_negate" />
+            <TextView
+                style="@style/Key"
+                android:tag="0"
+                android:text="0" />
+            <TextView
+                style="@style/Key"
+                android:tag=","
+                android:text="," />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="@dimen/asn_keypad_height"
+        android:layout_weight="1"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="2"
+            android:orientation="horizontal">
+            <TextView
+                style="@style/Key.Clear"
+                android:contentDescription="@string/key_clear"
+                android:tag="clear"
+                android:text="C" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="2"
+            android:orientation="horizontal">
+            <ImageView
+                style="@style/Key.Clear"
+                android:contentDescription="@string/key_backspace"
+                android:scaleType="center"
+                android:src="@drawable/asn_ic_backspace"
+                android:tag="back"
+                android:tint="@color/asn_text_primary" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
