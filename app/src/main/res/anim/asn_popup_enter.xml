@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<alpha xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="@integer/asn_motion_fade"
+    android:interpolator="@interpolator/asn_ease_soft"
+    android:fromAlpha="0" android:toAlpha="1" />

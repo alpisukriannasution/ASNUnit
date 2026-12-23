@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false"><objectAnimator android:propertyName="alpha" android:valueTo="0.38" android:valueType="floatType" android:duration="0" /></item>
+    <item android:state_pressed="true"><objectAnimator android:propertyName="alpha" android:valueTo="0.7" android:valueType="floatType" android:duration="@integer/asn_motion_press" /></item>
+    <item><objectAnimator android:propertyName="alpha" android:valueTo="1" android:valueType="floatType" android:duration="@integer/asn_motion_fade" /></item>
+</selector>

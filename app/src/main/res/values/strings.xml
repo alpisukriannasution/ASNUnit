@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<resources>
+    <string name="app_name">ASN Unit</string>
+    <string name="title">Konversi Satuan</string>
+    <string name="label_input">Kolom nilai masukan</string>
+    <string name="label_output">Kolom nilai hasil</string>
+    <string name="hint_zero" translatable="false">0</string>
+    <string name="pick_unit_current">Pilih satuan, saat ini %1$s</string>
+    <string name="copied">Nilai disalin</string>
+    <string name="key_clear">Hapus semua</string>
+    <string name="key_backspace">Hapus satu angka</string>
+    <string name="key_negate">Tukar tanda positif atau negatif</string>
+</resources>

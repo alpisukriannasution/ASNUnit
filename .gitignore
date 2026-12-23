@@ -1,0 +1,12 @@
+# ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0
+.gradle/
+build/
+local.properties
+captures/
+.idea/
+*.iml
+.DS_Store
+*.apk
+*.aab
+*.keystore
+*.jks

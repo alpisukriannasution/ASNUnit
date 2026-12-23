@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<resources>
+    <dimen name="asn_margin_screen">24dp</dimen>
+    <dimen name="asn_keypad_height">320dp</dimen>
+</resources>

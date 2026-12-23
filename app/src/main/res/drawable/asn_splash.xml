@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/asn_bg" />
+    <item android:width="192dp" android:height="192dp" android:gravity="center">
+        <shape android:shape="oval"><solid android:color="@color/ic_launcher_background" /></shape>
+    </item>
+    <item android:width="288dp" android:height="288dp" android:gravity="center"
+        android:drawable="@drawable/asn_splash_icon" />
+</layer-list>

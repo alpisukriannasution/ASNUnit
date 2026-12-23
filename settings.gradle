@@ -1,0 +1,19 @@
+// ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Project · Apache-2.0
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "ASN Unit"
+include ':app'
